@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "role": "Frontend Developer",
+    "description": "Build responsive and interactive user interfaces using React and Tailwind CSS.",
+    "location": "New York, USA",
+    "workType": "Remote",
+    "salary": "$30-45/hour"
+  },
+  {
+    "id": 2,
+    "role": "Backend Developer",
+    "description": "Develop scalable REST APIs and manage databases using Node.js and Express.",
+    "location": "San Francisco, USA",
+    "workType": "Onsite",
+    "salary": "$40-60/hour"
+  },
+  {
+    "id": 3,
+    "role": "Full Stack Developer",
+    "description": "Work on both frontend and backend technologies to deliver complete web solutions.",
+    "location": "Berlin, Germany",
+    "workType": "Hybrid",
+    "salary": "$50-70/hour"
+  },
+  {
+    "id": 4,
+    "role": "UI/UX Designer",
+    "description": "Design user-friendly interfaces and improve user experience with modern design tools.",
+    "location": "London, UK",
+    "workType": "Remote",
+    "salary": "$25-40/hour"
+  },
+  {
+    "id": 5,
+    "role": "DevOps Engineer",
+    "description": "Manage CI/CD pipelines and cloud infrastructure using AWS and Docker.",
+    "location": "Toronto, Canada",
+    "workType": "Hybrid",
+    "salary": "$60-80/hour"
+  },
+  {
+    "id": 6,
+    "role": "Mobile App Developer",
+    "description": "Build cross-platform mobile applications using React Native.",
+    "location": "Sydney, Australia",
+    "workType": "Remote",
+    "salary": "$35-55/hour"
+  }
+]
